@@ -1,0 +1,61 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Layla.App.Core", "Layla.App.Core\Layla.App.Core.csproj", "{9CF3A28C-AF42-4D90-880C-BECE12205BD5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Layla.App.Infrastructure", "Layla.App.Infrastructure\Layla.App.Infrastructure.csproj", "{7F622198-6D82-4F31-83D8-57EEEC9D4F81}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Layla.App.Shared", "Layla.App.Shared\Layla.App.Shared.csproj", "{0B5524E5-089E-471D-A19C-C2416F3A3AC8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Layla.App.Web", "Layla.App.Web\Layla.App.Web\Layla.App.Web.csproj", "{89B1CBD2-1580-4F75-97A7-6D4D9EF2CF21}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Layla.App.Web.Client", "Layla.App.Web\Layla.App.Web.Client\Layla.App.Web.Client.csproj", "{9219DE36-B306-4A0A-8C9B-32390098F1DF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Layla.App.Mobile", "Layla.App.Mobile\Layla.App.Mobile.csproj", "{D7634582-4666-4BCE-AED7-D462CE9BC4F6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Layla.App.Test", "Layla.App.Test\Layla.App.Test.csproj", "{81330140-BE06-47DF-8424-3311FAE69673}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9CF3A28C-AF42-4D90-880C-BECE12205BD5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9CF3A28C-AF42-4D90-880C-BECE12205BD5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9CF3A28C-AF42-4D90-880C-BECE12205BD5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9CF3A28C-AF42-4D90-880C-BECE12205BD5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7F622198-6D82-4F31-83D8-57EEEC9D4F81}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7F622198-6D82-4F31-83D8-57EEEC9D4F81}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7F622198-6D82-4F31-83D8-57EEEC9D4F81}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7F622198-6D82-4F31-83D8-57EEEC9D4F81}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0B5524E5-089E-471D-A19C-C2416F3A3AC8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0B5524E5-089E-471D-A19C-C2416F3A3AC8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0B5524E5-089E-471D-A19C-C2416F3A3AC8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0B5524E5-089E-471D-A19C-C2416F3A3AC8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{89B1CBD2-1580-4F75-97A7-6D4D9EF2CF21}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{89B1CBD2-1580-4F75-97A7-6D4D9EF2CF21}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{89B1CBD2-1580-4F75-97A7-6D4D9EF2CF21}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{89B1CBD2-1580-4F75-97A7-6D4D9EF2CF21}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9219DE36-B306-4A0A-8C9B-32390098F1DF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9219DE36-B306-4A0A-8C9B-32390098F1DF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9219DE36-B306-4A0A-8C9B-32390098F1DF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9219DE36-B306-4A0A-8C9B-32390098F1DF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D7634582-4666-4BCE-AED7-D462CE9BC4F6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D7634582-4666-4BCE-AED7-D462CE9BC4F6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D7634582-4666-4BCE-AED7-D462CE9BC4F6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D7634582-4666-4BCE-AED7-D462CE9BC4F6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{81330140-BE06-47DF-8424-3311FAE69673}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{81330140-BE06-47DF-8424-3311FAE69673}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{81330140-BE06-47DF-8424-3311FAE69673}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{81330140-BE06-47DF-8424-3311FAE69673}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7ED5B139-D78F-4E00-A197-2C18140C6B29}
+	EndGlobalSection
+EndGlobal

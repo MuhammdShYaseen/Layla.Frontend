@@ -1,4 +1,6 @@
-﻿namespace Layla.App.Core.DTOs.AdminDashboardDtos
+﻿using static Layla.App.Core.Enums.BookingEnums;
+
+namespace Layla.App.Core.DTOs.AdminDashboardDtos
 {
     public class StatusStatsDto
     {

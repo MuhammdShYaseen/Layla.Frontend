@@ -1,5 +1,7 @@
 ﻿
 
+using static Layla.App.Core.Enums.ApartmentEnums;
+
 namespace Layla.App.Core.DTOs.MainDtos
 {
     public class ApartmentSearchRequestDto
@@ -36,9 +38,9 @@ namespace Layla.App.Core.DTOs.MainDtos
         public DateTime? StartDate { get; set; }
         public DateTime? EndDate { get; set; }
         public string? Description { get; set; }
-        public Apartment.BuildingType? Type { get; set; }
-        public Apartment.ApartmentView? View { get; set; }
-        public Apartment.Amenities? Finishing { get; set; }
+        public BuildingType? Type { get; set; }
+        public ApartmentView? View { get; set; }
+        public Amenities? Finishing { get; set; }
         public bool? HasElevator { get; set; }
         public bool? HasParking { get; set; }
         public bool? HasPool { get; set; }

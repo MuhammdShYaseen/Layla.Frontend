@@ -1,4 +1,4 @@
-﻿using static LaylaApi.Models.MainModels.Booking;
+﻿using static Layla.App.Core.Enums.BookingEnums;
 
 namespace Layla.App.Core.DTOs.MainDtos
 {

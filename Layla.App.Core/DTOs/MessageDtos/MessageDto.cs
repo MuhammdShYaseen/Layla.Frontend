@@ -1,4 +1,6 @@
-﻿using static LaylaApi.Models.MainModels.Message;
+﻿
+
+using static Layla.App.Core.Enums.MessageEnums;
 
 namespace Layla.App.Core.DTOs.MessageDtos
 {

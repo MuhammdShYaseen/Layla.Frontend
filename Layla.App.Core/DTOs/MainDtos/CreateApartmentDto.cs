@@ -1,5 +1,5 @@
 ﻿using System.ComponentModel.DataAnnotations;
-using static LaylaApi.Models.MainModels.Apartment;
+using static Layla.App.Core.Enums.ApartmentEnums;
 
 namespace Layla.App.Core.DTOs.MainDtos
 {

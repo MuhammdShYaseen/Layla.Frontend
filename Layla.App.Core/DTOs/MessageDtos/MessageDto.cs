@@ -6,6 +6,7 @@ namespace Layla.App.Core.DTOs.MessageDtos
 {
     public sealed class MessageDto
     {
+
         public int Id { get; init; }
 
         public int ConversationId { get; init; }
@@ -21,5 +22,7 @@ namespace Layla.App.Core.DTOs.MessageDtos
         public int? VoiceDurationSeconds { get; init; }
 
         public DateTime SentAt { get; init; }
+
+        public bool IsRead { get; init; }
     }
 }

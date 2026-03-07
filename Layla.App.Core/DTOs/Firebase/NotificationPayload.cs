@@ -8,6 +8,6 @@ namespace Layla.App.Core.DTOs.Firebase
 
         public string? ConversationId { get; set; }
 
-        public string? SenderName { get; set; }
+        public string? SenderId { get; set; }
     }
 }

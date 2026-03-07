@@ -17,7 +17,7 @@ namespace Layla.App.Interfaces.DataCRUD
         Task<BookingDto?> UpdateStatusAsync(int bookingId, BookingStatus newStatus, int actorUserId, bool isAdmin, CancellationToken ct);
         Task<IEnumerable<CalendarEventDto>> GetCalendarAsync(int apartmentId);
         Task<bool> CancelAsync(int id, int renterId, CancellationToken ct);
-        Task<bool> DeleteAsync(int id);
+        Task<bool> DeleteAsync(int id, CancellationToken ct);
         Task<bool> CancelByOwnerAsync(CancellationToken ct, int bookingId, int ownerId, string? reason = null);
 
     }
